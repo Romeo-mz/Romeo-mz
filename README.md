@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Temps clair +42°F</code>
+<code>Weather: Grenoble Brumeux +32°F</code>
 <!-- weather-end -->
 
 <br>
