@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Brumeux +32°F</code>
+<code>Weather: Grenoble Smoky haze +30°F</code>
 <!-- weather-end -->
 
 <br>
