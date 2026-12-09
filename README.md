@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Smoky haze +30°F</code>
+<code>Weather: Grenoble Pluie éparse à proximité +37°F</code>
 <!-- weather-end -->
 
 <br>
