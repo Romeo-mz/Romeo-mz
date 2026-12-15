@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Brumeux +35°F</code>
+<code>Weather: Grenoble Couvert +35°F</code>
 <!-- weather-end -->
 
 <br>
