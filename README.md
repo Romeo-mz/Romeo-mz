@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Couvert +35°F</code>
+<code>Weather: Grenoble Temps clair +38°F</code>
 <!-- weather-end -->
 
 <br>
