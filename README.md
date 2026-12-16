@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Temps clair +38°F</code>
+<code>Weather: Grenoble Nuageux +41°F</code>
 <!-- weather-end -->
 
 <br>
