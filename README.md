@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Nuageux +41°F</code>
+<code>Weather: Grenoble Couvert +48°F</code>
 <!-- weather-end -->
 
 <br>
