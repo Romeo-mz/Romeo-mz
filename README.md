@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Couvert +48°F</code>
+<code>Weather: Grenoble Couvert +49°F</code>
 <!-- weather-end -->
 
 <br>
