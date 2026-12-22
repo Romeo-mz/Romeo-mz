@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Brouillard +39°F</code>
+<code>Weather: Grenoble Bruine légère +37°F</code>
 <!-- weather-end -->
 
 <br>
