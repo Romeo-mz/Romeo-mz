@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Bruine légère +37°F</code>
+<code>Weather: Grenoble Pluie éparse à proximité +40°F</code>
 <!-- weather-end -->
 
 <br>
