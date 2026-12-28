@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Nuageux +42°F</code>
+<code>Weather: Grenoble Brumeux +41°F</code>
 <!-- weather-end -->
 
 <br>
