@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Partiellement couvert +43°F</code>
+<code>Weather: Grenoble Couvert +46°F</code>
 <!-- weather-end -->
 
 <br>
