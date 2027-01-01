@@ -27,7 +27,7 @@
 
 <!-- weather-start -->
 
-<code>Weather: Grenoble Averses légères +40°F</code>
+<code>Weather: Grenoble Pluie légère +38°F</code>
 <!-- weather-end -->
 
 <br>
